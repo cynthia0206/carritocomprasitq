@@ -16,10 +16,4 @@ public class LoginServiceSessionImplement implements LoginService {
         }
         return Optional.empty();
     }
-
-    @Override
-    public void setUsername(HttpServletRequest request, String username) {
-        HttpSession session = request.getSession();
-        session.setAttribute("username", username);
-    }
 }
